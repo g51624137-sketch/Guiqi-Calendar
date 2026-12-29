@@ -1,0 +1,28 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/surface" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:paddingHorizontal="14dp" android:paddingVertical="8dp"
+    android:background="@drawable/surface" android:gravity="center_vertical">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/date" style="@style/Line" android:text="@string/date_label" android:fontFamily="sans-serif-medium"/>
+        <TextView android:id="@+id/count" style="@style/Line" android:layout_width="0dp" android:layout_weight="1" android:paddingEnd="0dp" android:paddingStart="6.0dp"/>
+        <TextClock android:id="@+id/clock" style="@style/Line" android:timeZone="Asia/Shanghai" android:format12Hour="HH:mm" android:format24Hour="HH:mm" android:visibility="gone"/>
+        <ImageView android:id="@+id/refresh" android:layout_width="32dp" android:layout_height="30dp" android:scaleType="center" android:src="@drawable/refresh" android:contentDescription="@string/refresh_label"/>
+        <ImageView android:id="@+id/more" android:layout_width="30dp" android:layout_height="30dp" android:scaleType="center" android:src="@drawable/more" android:contentDescription="@string/options_label"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/headline" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <TextView android:id="@+id/title" style="@style/Line" android:layout_width="0dp" android:layout_weight="1" android:fontFamily="sans-serif-medium" android:textSize="19sp" android:text="@string/app_name"/>
+        <Chronometer android:id="@+id/timer" style="@style/Line" android:paddingHorizontal="3dp" android:visibility="gone" android:countDown="true"/>
+        <TextView android:id="@+id/relative" style="@style/Line" android:paddingEnd="0dp" android:paddingStart="6.0dp"/>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp">
+        <TextView android:id="@+id/time" style="@style/Line" android:text="@string/setup_label"/>
+        <Chronometer android:id="@+id/smalltimer" style="@style/Line" android:paddingHorizontal="4dp" android:visibility="gone" android:countDown="true"/>
+        <TextView android:id="@+id/place" style="@style/Line" android:paddingEnd="0dp" android:paddingStart="8.0dp" android:layout_width="0dp" android:layout_weight="1"/>
+    </LinearLayout>
+    <TextView android:id="@+id/extra" style="@style/Line" android:layout_marginTop="3dp" android:visibility="gone"/>
+    <ProgressBar android:id="@+id/progress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="5dp" android:layout_marginTop="4dp" android:visibility="gone"/>
+    <TextView android:id="@+id/next" style="@style/Line" android:layout_marginTop="5dp" android:visibility="gone"/>
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="8dp" android:divider="@null" android:visibility="gone"/>
+    <TextView android:id="@+id/tomorrow" style="@style/Line" android:layout_marginTop="5dp" android:visibility="gone"/>
+    <TextView android:id="@+id/pin" style="@style/Line" android:layout_marginTop="4dp" android:visibility="gone"/>
+</LinearLayout>

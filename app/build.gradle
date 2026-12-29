@@ -1,0 +1,20 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'com.guiqi.calendar'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'com.guiqi.calendar'
+        minSdk 31
+        targetSdk 36
+        versionCode 10003
+        versionName '1.0.0-alpha.3'
+    }
+    buildFeatures { buildConfig true }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies { testImplementation 'junit:junit:4.13.2' }

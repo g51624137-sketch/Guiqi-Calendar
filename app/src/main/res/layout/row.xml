@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/row" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="6dp" android:gravity="center_vertical">
+    <TextView android:id="@+id/marker" style="@style/Line" android:layout_width="3dp" android:layout_height="30dp"/>
+    <TextView android:id="@+id/span" style="@style/Line" android:paddingHorizontal="8dp"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+        <TextView android:id="@+id/subject" style="@style/Line"/>
+        <TextView android:id="@+id/location" style="@style/Line"/>
+    </LinearLayout>
+</LinearLayout>

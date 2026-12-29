@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">归期</string>
+    <string name="compact">日期、下一件事与地点</string>
+    <string name="standard">现在和接下来，掌握今日安排</string>
+    <string name="expanded">今日时间轴与明日预告</string>
+    <style name="App" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#22735E</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#F1F4F2</item>
+    </style>
+    <style name="Line">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">#253630</item>
+    </style>
+    <string name="date_label">今日日程</string>
+    <string name="refresh_label">刷新日程</string>
+    <string name="options_label">卡片设置</string>
+    <string name="setup_label">轻点配置日历</string>
+</resources>
